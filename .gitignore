@@ -1,0 +1,8 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+/AdventOfCode2026/Input/Day*.txt
+.idea/
+AdventOfCode2026.sln.DotSettings.user
